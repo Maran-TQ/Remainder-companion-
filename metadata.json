@@ -1,0 +1,6 @@
+{
+  "name": "Reminder Companion",
+  "description": "Small reminders. Better you. Friendly animated Windows desktop companions that gently nudge you to drink water, rest your eyes, and build healthier habits without breaking your flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

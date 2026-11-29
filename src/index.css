@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #EDF3FB;
+    color: #0F172A;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Luminous soft iOS ambient wallpaper canvas behind frosted materials */
+.ios-wallpaper {
+  background-color: #EAF1FA;
+  background-image:
+    radial-gradient(at 12% 8%, rgba(56, 189, 248, 0.28) 0px, transparent 48%),
+    radial-gradient(at 88% 12%, rgba(99, 102, 241, 0.20) 0px, transparent 46%),
+    radial-gradient(at 78% 62%, rgba(52, 211, 153, 0.20) 0px, transparent 50%),
+    radial-gradient(at 18% 82%, rgba(96, 165, 250, 0.22) 0px, transparent 52%);
+  background-attachment: fixed;
+}
+
+/* iOS Vibrancy Frosted Glass Materials */
+.ios-glass-nav {
+  background: rgba(244, 248, 255, 0.68);
+  backdrop-filter: blur(26px) saturate(190%);
+  -webkit-backdrop-filter: blur(26px) saturate(190%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.05);
+}
+
+.ios-glass {
+  background: rgba(255, 255, 255, 0.62);
+  backdrop-filter: blur(24px) saturate(185%);
+  -webkit-backdrop-filter: blur(24px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  box-shadow:
+    0 14px 36px rgba(15, 35, 66, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.ios-glass-strong {
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(32px) saturate(195%);
+  -webkit-backdrop-filter: blur(32px) saturate(195%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 24px 60px rgba(15, 35, 66, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.ios-glass-inset {
+  background: rgba(255, 255, 255, 0.42);
+  backdrop-filter: blur(14px) saturate(165%);
+  -webkit-backdrop-filter: blur(14px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.68);
+  box-shadow: inset 0 1px 2px rgba(15, 35, 66, 0.04);
+}
+
+.ios-bubble {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(24px) saturate(195%);
+  -webkit-backdrop-filter: blur(24px) saturate(195%);
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  box-shadow:
+    0 14px 32px rgba(15, 35, 66, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.stage-dot-grid {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
